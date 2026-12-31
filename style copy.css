@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, "Segoe UI", sans-serif; color: #1e293b; background: #f4f7f6; font-synthesis: none; }
+body { margin: 0; }
+.app { max-width: 1180px; margin: auto; padding: 0 28px 48px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 0; border-bottom: 1px solid #dce7e2; }
+.brand { display: flex; gap: 12px; align-items: center; }
+.brand strong, .brand small { display: block; }
+.brand strong { font-size: 17px; color: #132f30; }
+.brand small, small, .muted { color: #71827c; font-size: 13px; }
+.logo { width: 42px; height: 42px; border-radius: 14px; display: grid; place-items: center; background: #176b59; color: white; font-size: 23px; font-weight: 700; }
+.header .field { margin: 0; min-width: 180px; }
+.intro { padding: 38px 0 25px; }
+.intro h1 { font-size: clamp(28px, 4vw, 43px); letter-spacing: -1.5px; margin: 8px 0; color: #153732; }
+.intro p { color: #6d7f78; margin: 0; }
+.eyebrow { color: #38846d; font-size: 11px; letter-spacing: 1.5px; font-weight: 800; }
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+.stat { background: #174d42; color: #fff; border-radius: 18px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 8px 24px #183c3212; }
+.stat:nth-child(2) { background: #e2f1e9; color: #234c3e; }
+.stat:nth-child(3) { background: #e9ecdf; color: #3f4b32; }
+.stat span { font-size: 11px; font-weight: 700; letter-spacing: 1px; opacity: .75; }
+.stat strong { font-size: 28px; letter-spacing: -.7px; }
+.stat small { color: inherit; opacity: .7; }
+.layout { display: grid; grid-template-columns: 1fr 1.15fr; gap: 20px; align-items: stretch; }
+.card { background: white; border: 1px solid #e4ece8; border-radius: 20px; padding: 25px; box-shadow: 0 10px 30px #1a3e3210; }
+h2 { color: #203b34; font-size: 21px; margin: 7px 0; letter-spacing: -.4px; }
+.card p { line-height: 1.5; }
+.field { display: flex; flex-direction: column; gap: 7px; margin: 15px 0; }
+.field span { font-size: 12px; font-weight: 700; color: #415d53; }
+input, select, button { font: inherit; }
+input, select { border: 1px solid #d6e3dc; background: #fbfdfc; border-radius: 10px; padding: 11px 12px; width: 100%; color: #1e3830; min-width: 0; }
+input:focus, select:focus, button:focus-visible { outline: 3px solid #83cdb0; outline-offset: 2px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.actions { display: flex; gap: 10px; margin-top: 20px; }
+button { cursor: pointer; border: 1px solid #d6e3dc; background: white; color: #244e41; border-radius: 10px; padding: 10px 16px; font-weight: 700; }
+button:hover { filter: brightness(.96); }
+button:disabled { opacity: .55; cursor: wait; }
+.primary { background: #176b59; border-color: #176b59; color: white; }
+.bars { margin-top: 28px; }
+.bar-row { margin: 0 0 20px; }
+.bar-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; font-size: 13px; color: #466258; }
+.track { height: 11px; border-radius: 99px; background: #edf3ef; overflow: hidden; }
+.fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, #2b9b7c, #92d4ac); }
+.list-card { margin-top: 20px; }
+.section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.expense-row { display: flex; align-items: center; gap: 12px; padding: 16px 0; border-top: 1px solid #eef3f0; }
+.expense-info { flex: 1; min-width: 0; }
+.expense-info strong, .expense-info small { display: block; overflow-wrap: anywhere; }
+.expense-info small { margin-top: 5px; } .expense-row b { white-space: nowrap; color: #245649; } .link { border: 0; padding: 6px; color: #247c63; background: transparent; font-size: 13px; } .danger { color: #b65353; } .empty { text-align: center; padding: 24px; color: #82948c; } .notice, .error { border-radius: 12px; padding: 13px 16px; margin-bottom: 16px; font-size: 14px; } .notice { background: #fff5d9; color: #765b19; } .error { background: #fff0ed; color: #98433a; } footer { text-align: center; color: #92a29a; font-size: 12px; margin-top: 25px; } @media (max-width: 700px) { .app { padding: 0 16px 35px; } .header { align-items: flex-start; } .metrics { grid-template-columns: 1fr; } .layout { grid-template-columns: 1fr; } .expense-row { flex-wrap: wrap; } .expense-info { flex-basis: 60%; } }
